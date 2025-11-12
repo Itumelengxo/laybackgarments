@@ -1,0 +1,140 @@
+/*new style*/
+.woocommerce-orders-table a.mwb_track_order,
+.woocommerce-orders-table a.thickbox {
+  margin-top: 5px;
+}
+
+.wps-form-row-wide input,
+.wps-form-row-wide textarea,
+.wps-form-row-wide select {
+  width: 300px !important;
+}
+
+.wps_export {
+  margin-top: 8px;
+  margin-bottom: 8px;
+  background-color: green !important;
+  color: white !important;
+}
+
+.wps_wot_guest_user_export_button {
+  display: block !important;
+  margin-top: 20px !important;
+  background-color: green !important;
+  color: white !important;
+}
+
+.wps-dhl-status p {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  margin: 0;
+}
+.wps-dhl-tracking {
+  border: 1px solid #e2e2e2;
+  padding: 20px;
+  border-radius: 10px;
+  background: #fdfdfd;
+  font-family: sans-serif;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.wps-dhl-tracking h3 {
+  margin-top: 0;
+  font-size: 1.4em;
+  color: #333;
+}
+
+.wps-dhl-status {
+  border-left: 5px solid #0288d1;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  font-size: 1.1em;
+  border-radius: 4px;
+}
+
+.wps-dhl-event-list {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 20px;
+  position: relative;
+}
+
+.wps-dhl-event-item {
+  margin-bottom: 12px;
+  padding: 15px 15px 15px 60px;
+  background: #ffffff;
+  border: 1px solid #ddd;
+  border-left: 4px solid #ff9800;
+  border-radius: 6px;
+  position: relative;
+  min-height: 60px;
+  opacity: 0.3;
+  transition: opacity 0.5s, border-left-color 0.5s;
+}
+
+.wps-dhl-event-item.active {
+  opacity: 1;
+  border-left-color: #4caf50;
+}
+
+.wps-dhl-event-item strong {
+  display: block;
+  color: #000;
+}
+
+.wps-dhl-event-item small {
+  color: #555;
+}
+
+.wps-truck-icon {
+  position: absolute;
+  width: 40px;
+  left: 10px;
+  top: 0;
+  z-index: 10;
+  transition: top 0.5s ease-in-out;
+}
+
+.wps-truck-icon img {
+  width: 40px;
+}
+
+@keyframes wps-truck-bounce {
+  0% {
+    transform: translateY(0);
+  }
+  25% {
+    transform: translateY(-5px);
+  }
+  50% {
+    transform: translateY(0);
+  }
+  75% {
+    transform: translateY(-2px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+.wps-truck-starting {
+  animation: wps-truck-bounce 0.6s ease-in-out infinite;
+}
+
+.wps-dhl-event-item {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.wps-dhl-event-item:hover,
+.wps-dhl-event-item.lifted {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 1;
+}
+a.woocommerce-button.button.dhl_tracking {
+  margin-top: 7px !important;
+}

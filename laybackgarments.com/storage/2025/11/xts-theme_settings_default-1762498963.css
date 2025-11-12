@@ -1,0 +1,164 @@
+@font-face {
+  font-weight: normal;
+  font-style: normal;
+  font-family: "woodmart-font";
+  src: url("//laybackgarments.com/wp-content/themes/woodmart/fonts/woodmart-font-1-400.woff2?v=8.2.2")
+    format("woff2");
+}
+
+@font-face {
+  font-family: "star";
+  font-weight: 400;
+  font-style: normal;
+  src: url("//laybackgarments.com/wp-content/plugins/woocommerce/assets/fonts/star.eot?#iefix")
+      format("embedded-opentype"),
+    url("//laybackgarments.com/wp-content/plugins/woocommerce/assets/fonts/star.woff")
+      format("woff"),
+    url("//laybackgarments.com/wp-content/plugins/woocommerce/assets/fonts/star.ttf")
+      format("truetype"),
+    url("//laybackgarments.com/wp-content/plugins/woocommerce/assets/fonts/star.svg#star")
+      format("svg");
+}
+
+@font-face {
+  font-family: "WooCommerce";
+  font-weight: 400;
+  font-style: normal;
+  src: url("//laybackgarments.com/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.eot?#iefix")
+      format("embedded-opentype"),
+    url("//laybackgarments.com/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.woff")
+      format("woff"),
+    url("//laybackgarments.com/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.ttf")
+      format("truetype"),
+    url("//laybackgarments.com/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.svg#WooCommerce")
+      format("svg");
+}
+
+:root {
+  --wd-text-font: "Inter", Arial, Helvetica, sans-serif;
+  --wd-text-font-weight: 400;
+  --wd-text-color: rgb(0, 0, 0);
+  --wd-text-font-size: 13px;
+  --wd-title-font: "Benzine Medium", Arial, Helvetica, sans-serif;
+  --wd-title-font-weight: 600;
+  --wd-title-transform: none;
+  --wd-title-color: rgb(11, 102, 35);
+  --wd-entities-title-font: "Benzine Medium", Arial, Helvetica, sans-serif;
+  --wd-entities-title-font-weight: 500;
+  --wd-entities-title-transform: capitalize;
+  --wd-entities-title-color: rgb(107, 107, 107);
+  --wd-entities-title-color-hover: rgb(51 51 51 / 65%);
+  --wd-alternative-font: Arial, Helvetica, sans-serif;
+  --wd-widget-title-font: Arial, Helvetica, sans-serif;
+  --wd-widget-title-font-weight: 200;
+  --wd-widget-title-transform: inherit;
+  --wd-widget-title-color: rgb(11, 102, 35);
+  --wd-widget-title-font-size: 16px;
+  --wd-header-el-font: Arial, Helvetica, sans-serif;
+  --wd-header-el-font-weight: 200;
+  --wd-header-el-transform: inherit;
+  --wd-header-el-font-size: 14px;
+  --wd-primary-color: rgb(0, 0, 0);
+  --wd-alternative-color: rgb(68, 68, 68);
+  --wd-link-color: rgb(11, 102, 35);
+  --wd-link-color-hover: #242424;
+  --btn-default-bgcolor: #f7f7f7;
+  --btn-default-bgcolor-hover: #efefef;
+  --btn-accented-bgcolor: rgb(11, 102, 35);
+  --btn-accented-bgcolor-hover: rgb(89, 89, 89);
+  --wd-form-brd-width: 2px;
+  --notices-success-bg: #459647;
+  --notices-success-color: #fff;
+  --notices-warning-bg: #e0b252;
+  --notices-warning-color: #fff;
+}
+.wd-popup.wd-age-verify {
+  --wd-popup-width: 500px;
+}
+.wd-popup.wd-promo-popup {
+  background-color: #111111;
+  background-image: url(https://laybackgarments.com/wp-content/uploads/2021/07/promo-popup.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+  --wd-popup-width: 800px;
+}
+:is(.woodmart-woocommerce-layered-nav, .wd-product-category-filter)
+  .wd-scroll-content {
+  max-height: 223px;
+}
+.wd-page-title {
+  background-color: #0a0a0a;
+  background-image: url(https://laybackgarments.com/wp-content/uploads/2021/09/electronics-page-title.jpg);
+  background-size: cover;
+  background-position: center center;
+}
+.wd-footer {
+  background-color: rgb(255, 255, 255);
+  background-image: none;
+}
+html .wd-nav-mobile > li > a {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 400;
+  text-transform: none;
+  color: rgb(11, 102, 35);
+}
+.product-labels .product-label.out-of-stock {
+  background-color: rgba(168, 168, 168, 0);
+  color: rgba(238, 238, 34, 0);
+}
+.wd-popup.popup-quick-view {
+  --wd-popup-width: 920px;
+}
+
+@media (max-width: 768.98px) {
+  :root {
+    --wd-header-el-font-size: 7px;
+  }
+  html .wd-nav-mobile > li > a {
+    font-size: 12px;
+  }
+}
+:root {
+  --wd-container-w: 1222px;
+  --wd-form-brd-radius: 35px;
+  --btn-default-color: #333;
+  --btn-default-color-hover: #333;
+  --btn-accented-color: #fff;
+  --btn-accented-color-hover: #fff;
+  --btn-default-brd-radius: 35px;
+  --btn-default-box-shadow: none;
+  --btn-default-box-shadow-hover: none;
+  --btn-accented-brd-radius: 35px;
+  --btn-accented-box-shadow: none;
+  --btn-accented-box-shadow-hover: none;
+  --wd-brd-radius: 0px;
+}
+
+@media (min-width: 1222px) {
+  [data-vc-full-width]:not([data-vc-stretch-content]),
+  :is(.vc_section, .vc_row).wd-section-stretch {
+    padding-left: calc(
+      (100vw - 1222px - var(--wd-sticky-nav-w) - var(--wd-scroll-w)) / 2
+    );
+    padding-right: calc(
+      (100vw - 1222px - var(--wd-sticky-nav-w) - var(--wd-scroll-w)) / 2
+    );
+  }
+}
+
+@font-face {
+  font-family: "BENZIN";
+  src: url("//laybackgarments.com/wp-content/uploads/2023/09/Benzin-ExtraBold.woff")
+    format("woff");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Benzine Medium";
+  src: url("//laybackgarments.com/wp-content/uploads/2023/10/Benzin-Medium-1.woff")
+    format("woff");
+  font-weight: 400;
+  font-style: normal;
+}
